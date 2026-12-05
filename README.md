@@ -19,11 +19,11 @@ Je construis des applications web : chat, livraison de repas, gestion de magasin
 
 | Projet | Description | Stack |
 |---|---|---|
-| [Chat-App](https://github.com/mahdifrikkel48/Chat-App) | Application de messagerie | Laravel, Blade |
-| [Food-Delivery-website](https://github.com/mahdifrikkel48/Food-Delivery-website) | Site de livraison de repas | Laravel, Blade |
-| [gestion_store](https://github.com/mahdifrikkel48/gestion_store) | Application de gestion de magasin | Laravel, Blade |
+| [Chat-App](https://github.com/mahdifrikkel48/Chat-App) | Application de messagerie | Laravel, Blade ,react |
+| [Food-Delivery-website](https://github.com/mahdifrikkel48/Food-Delivery-website) | Site de livraison de repas | Laravel, Blade ,react |
+| [gestion_store](https://github.com/mahdifrikkel48/gestion_store) | Application de gestion de magasin | Laravel, react |
 | [gestion_stagaire](https://github.com/soufianchaibi6-ui/gestion_stagaire) | Gestion des stagiaires dans un CHU (projet en collaboration) | PHP |
-| [portfolio](https://github.com/mahdifrikkel48/portfolio) | Mon portfolio personnel | CSS |
+| [portfolio](https://github.com/mahdifrikkel48/portfolio) | Mon portfolio personnel | CSS ,js ,httml |
 
 ## 📊 GitHub Stats
 
